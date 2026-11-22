@@ -119,10 +119,12 @@ export default function ContactForm() {
         {status === "submitting" && <Loader2 size={16} className="animate-spin" />}
         {status === "submitting" ? "Sending..." : "Send on WhatsApp"}
       </button>
-
-      <p className="text-xs text-neutral-500">
-        By submitting, you agree to be contacted by call or WhatsApp about our projects.
-      </p>
+      
+      <div className="mt-2 text-xs text-neutral-600">
+        Your details open in WhatsApp. Tap Send to share them with us. See our{" "}
+        <a href="/privacy-policy" target="_blank" className="underline">Privacy Policy</a>.
+      </div>
+      
     </form>
   );
 }

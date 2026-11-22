@@ -16,7 +16,7 @@ export default function FeaturedProjects() {
           subtitle="NIT / NMRDA sanctioned layouts with modern amenities, planned for comfortable living and long-term value."
         />
         <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {ongoing.map((p) => (
+          {ongoing.slice(0, 6).map((p) => (
             <ProjectCard key={p.slug} project={p} />
           ))}
         </div>

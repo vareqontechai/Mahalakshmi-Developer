@@ -65,6 +65,14 @@ export default function Footer() {
 
       <div className="border-t border-brand/10">
         <div className="mx-auto max-w-7xl px-4 py-5 text-xs leading-relaxed text-neutral-500 sm:px-6 lg:px-8">
+          <div className="mb-2 flex gap-4">
+            <Link href="/privacy-policy" className="underline transition hover:text-gold">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="underline transition hover:text-gold">
+              Terms &amp; Conditions
+            </Link>
+          </div>
           <p>
             {site.partnerNote} MahaRERA Agent No: {site.reraAgentNo}
           </p>

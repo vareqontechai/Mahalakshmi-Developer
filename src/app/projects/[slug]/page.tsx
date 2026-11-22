@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { MapPin, Check, Phone, MessageCircle, ExternalLink, ShieldCheck } from "lucide-react";
+import { MapPin, Check, Phone, MessageCircle, ExternalLink, ShieldCheck} from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
 import EnquiryButton from "@/components/ui/EnquiryButton";
@@ -46,6 +46,7 @@ export default async function ProjectPage({ params }: Params) {
     { label: "Location", value: project.location },
     project.totalPlots ? { label: "Total plots", value: String(project.totalPlots) } : null,
     project.plotSize ? { label: "Plot sizes", value: project.plotSize } : null,
+    project.area ? { label: "Area", value: project.area } : null,
     { label: "Status", value: statusLabel },
   ].filter(Boolean) as { label: string; value: string }[];
 

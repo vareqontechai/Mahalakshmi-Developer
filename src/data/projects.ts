@@ -4,6 +4,29 @@ const img = (slug: string, file: string, alt: string): GalleryImage => ({
   src: `/projects/${slug}/${file}`,
   alt,
 });
+const DEV = "https://mahalaxmiinfra.in";
+const devImg = (file: string) => encodeURI(`${DEV}/images/projects_images/${file}`);
+const devPdf = (file: string) => encodeURI(`${DEV}/documents/property_documents/${file}`);
+const devGallery = (title: string, files: string[]): GalleryImage[] =>
+  files.map((f, i) => ({ src: devImg(f), alt: `${title} - photo ${i + 1}` }));
+
+const BASE_AMENITIES = [
+  "Internal cement concrete road",
+  "Sewage line",
+  "Electric network with transformer",
+  "Kids park",
+  "Garden",
+  "Storm water drainage",
+  "Open space (public utility)",
+  "Sewage treatment plant",
+  "Open space compound wall",
+];
+const COMMON_HIGHLIGHTS = [
+  "NIT / NMRDA sanctioned layout with RL",
+  "Layout fencing with entrance gate",
+  "Plantation across the entire layout",
+  "Bank finance available, 75% to 80% from nationalized banks (subject to bank approval)",
+];
 const A = "mahalaxmi-nagar-51-anaya";
 const M41 = "mahalaxmi-nagar-41";
 
@@ -208,6 +231,146 @@ masterPlan: `/projects/${A}/master-plan.jpg`,
 coverType: "plan",
 address: "Mouza Bhilgaon, Kh. No. 18/1, 18/2 and 35, near Rainbow Kids Campus Preschool, Nagpur",
   },
+  {
+  slug: "mahalaxmi-nagar-49",
+  name: "Mahalaxmi Nagar 49",
+  shortName: "Nagar 49",
+  status: "ongoing",
+  type: "NIT / NMRDA Sanctioned Plots",
+  location: "Sondapar, Nagpur",
+  tagline: "A 17-acre layout close to AIIMS, NCI and Samruddhi Circle.",
+  description:
+    "A 17-acre sanctioned layout of 212 plots at Sondapar. It sits close to AIIMS, the National Cancer Institute, the Samruddhi interchange and MIHAN, with fencing, an entrance gate, plantation and a full set of basic facilities.",
+  totalPlots: 212,
+  area: "17 acres",
+  highlights: ["212 plots on 17 acres", ...COMMON_HIGHLIGHTS],
+  amenities: [...BASE_AMENITIES, "Basketball court", "Cricket pitch", "Meditation centre"],
+  reraNo: "P1190002600062",
+  address: "22H9+QX3, Sondapar, Maharashtra 441108",
+  nearby: [
+    { place: "National Cancer Institute", time: "2.5 km" },
+    { place: "Samruddhi Circle", time: "3 km" },
+    { place: "VCA Jamtha Stadium", time: "3 km" },
+    { place: "AIIMS Nagpur", time: "3.5 km" },
+    { place: "TCS / Infosys, MIHAN", time: "5 km" },
+    { place: "Nagpur Airport", time: "8 km" },
+  ],
+  coverImage: devImg("1790598830_thumb_M-49-.jpg"),
+  gallery: devGallery("Mahalaxmi Nagar 49", [
+    "1790598830_gallery_G1.jpg", "1790598830_gallery_G3.jpg", "1790598830_gallery_G4.jpg",
+    "1790598830_gallery_G5.jpg", "1790598830_gallery_G6.jpg", "1790598830_gallery_G7.jpg",
+    "1790598830_gallery_G8.jpg", "1790598830_gallery_G9.jpg", "1790598830_gallery_G11.jpg",
+  ]),
+  brochureUrl: devPdf("1788344235_doc_M-49 LEAFLET PRINTING FINAL compress.pdf"),
+},
+{
+  slug: "mahalaxmi-nagar-45",
+  name: "Mahalaxmi Nagar 45",
+  shortName: "Nagar 45",
+  status: "ongoing",
+  type: "NIT / NMRDA Sanctioned Plots",
+  location: "Sumthana, Hingna, Nagpur",
+  tagline: "385 plots across 29 acres near MIHAN, AIIMS and Samruddhi Mahamarg.",
+  description:
+    "A 29.22-acre layout of 385 plots at Sumthana, planned in two sectors. NIT / NMRDA sanctioned with RL, with convenient access to MIHAN, AIIMS, the National Cancer Institute, D-Mart and Samruddhi Mahamarg.",
+  totalPlots: 385,
+  area: "29.22 acres",
+  highlights: ["385 plots on 29.22 acres", "Two sectors (S-1 and S-2)", ...COMMON_HIGHLIGHTS],
+  amenities: [...BASE_AMENITIES, "Basketball court", "Cricket pitch", "Meditation centre"],
+  reraNo: "S-1: P1190002501447, S-2: P1190002501287",
+  address:
+    "Mahalaxmi Nagar 45, Kh. No. 38/3, 50 & 50/1 and 37/2, 37/3 & 59/1, P.H. No. 72, Mouza Sumthana, Tah. Hingna, Dist. Nagpur",
+  nearby: [
+    { place: "D-Mart", time: "Nearby" },
+    { place: "Samruddhi Mahamarg", time: "Nearby" },
+    { place: "National Cancer Institute", time: "Nearby" },
+    { place: "AIIMS Nagpur", time: "Nearby" },
+    { place: "MIHAN", time: "Nearby" },
+  ],
+  coverImage: devImg("1769078680_thumb_M-45.jpg"),
+  gallery: devGallery("Mahalaxmi Nagar 45", [
+    "1769078680_gallery_12.jpg", "1769078680_gallery_S-1.jpg", "1769078752_gallery_10.jpg",
+    "1769078752_gallery_11.jpg", "1769078810_gallery_8.jpg", "1769078810_gallery_9.jpg",
+    "1769078844_gallery_2.jpg", "1769078844_gallery_3.jpg", "1769078857_gallery_4.jpg",
+    "1769078857_gallery_5.jpg",
+  ]),
+  brochureUrl: devPdf("1769078680_doc_M-45 FINAL LEAFLET NEW_compressed (2) (1)_compressed-compressed.pdf"),
+},
+{
+  slug: "mahalaxmi-nagar-47",
+  name: "Mahalaxmi Nagar 47",
+  shortName: "Nagar 47",
+  status: "ongoing",
+  type: "NIT / NMRDA Sanctioned Plots",
+  location: "New Nanda, near Koradi, Nagpur",
+  tagline: "237 plots near Koradi, with Haldiram and AM Cinema close by.",
+  description:
+    "A 237-plot sanctioned layout at New Nanda, near Koradi. Haldiram, AM Cinema and Naivedhyam Northstar are within about 500 metres, and the Koradi temple is about 3 km away.",
+  totalPlots: 237,
+  highlights: ["237 plots", ...COMMON_HIGHLIGHTS],
+  amenities: BASE_AMENITIES,
+  address: "739R+G6Q Nanda, Maharashtra",
+  nearby: [
+    { place: "AM Cinema", time: "0.5 km" },
+    { place: "Haldiram", time: "0.5 km" },
+    { place: "Naivedhyam Northstar", time: "0.5 km" },
+    { place: "Koradi Temple", time: "3 km" },
+  ],
+  coverImage: devImg("1773222871_thumb_M-47.jpg"),
+  gallery: [],
+},
+{
+  slug: "mahalaxmi-nagar-43",
+  name: "Mahalaxmi Nagar 43",
+  shortName: "Nagar 43",
+  status: "ongoing",
+  type: "NIT / NMRDA Sanctioned Plots",
+  location: "Shankarpur, Nagpur",
+  tagline: "109 plots on 8.42 acres in Shankarpur.",
+  description:
+    "A compact 8.42-acre layout of 109 plots at Shankarpur, with a kids' park, garden, meditation centre and essential infrastructure. D-Mart and SS International School are nearby.",
+  totalPlots: 109,
+  area: "8.42 acres",
+  highlights: ["109 plots on 8.42 acres", ...COMMON_HIGHLIGHTS],
+  amenities: [...BASE_AMENITIES, "Meditation centre"],
+  // TODO: verify on MahaRERA. The developer's site shows letter O's in this number.
+  reraNo: "P50500081053",
+  address:
+    "Mahalaxmi Nagar 43, Kh. No. 5/1, 5/2 & 11, P.H. No. 42, Mouza Shankarpur, Tah. Nagpur (Gramin), Dist. Nagpur",
+  nearby: [
+    { place: "D-Mart", time: "Nearby" },
+    { place: "SS International School", time: "Nearby" },
+    { place: "Podar", time: "Nearby" },
+  ],
+  coverImage: devImg("1765015487_thumb_M-43-THUMBNAIL.jpg"),
+  gallery: devGallery("Mahalaxmi Nagar 43", [
+    "1765015487_gallery_G-1.jpg", "1765015487_gallery_G-2.jpg",
+    "1765015487_gallery_G-3.jpg", "1765015487_gallery_G-4.jpg",
+  ]),
+  brochureUrl: devPdf("1765015487_doc_M-43 FINAL LEAFLET NEW.pdf"),
+},
+{
+  slug: "mahalaxmi-nagar-52",
+  name: "Mahalaxmi Nagar 52",
+  shortName: "Nagar 52",
+  status: "ongoing",
+  type: "NIT / NMRDA Sanctioned Plots",
+  location: "Dhamna, Nagpur",
+  tagline: "56 plots near the Outer Ring Road at Dhamna.",
+  description:
+    "A 56-plot sanctioned layout at Dhamna. The Outer Ring Road is about 2 km away and St. Paul International School about 1 km.",
+  totalPlots: 56,
+  highlights: ["56 plots", ...COMMON_HIGHLIGHTS],
+  amenities: BASE_AMENITIES,
+  reraNo: "P50500077213",
+  address: "24VJ+3XC Dhamana, Maharashtra",
+  nearby: [
+    { place: "St. Paul International School", time: "1 km" },
+    { place: "Outer Ring Road", time: "2 km" },
+  ],
+  coverImage: devImg("1773218364_thumb_M-52.jpg"),
+  gallery: [],
+},
 ];
 
 export const getProjectsByStatus = (status: ProjectStatus) =>

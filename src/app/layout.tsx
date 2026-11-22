@@ -6,6 +6,7 @@ import Footer from "@/components/layout/Footer";
 import FloatingActions from "@/components/layout/FloatingActions";
 import EnquiryProvider from "@/components/enquiry/EnquiryProvider";
 import { site } from "@/data/site";
+import ChatWidget from "@/components/chat/ChatWidget";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -36,6 +37,7 @@ export default function RootLayout({
     <main className="flex-1">{children}</main>
     <Footer />
     <FloatingActions />
+    <ChatWidget />
   </EnquiryProvider>
 </body>
     </html>

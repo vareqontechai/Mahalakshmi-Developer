@@ -28,4 +28,6 @@ export interface Project {
   coverType?: "render" | "plan";
   address?: string;
   nearby?: { place: string; time: string }[];
+  area?: string;
+  brochureUrl?: string;
 }
