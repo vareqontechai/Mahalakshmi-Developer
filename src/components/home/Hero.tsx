@@ -49,7 +49,7 @@ export default function Hero() {
       <div className="relative mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="max-w-2xl text-white">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold sm:text-sm">
-            NIT / NMRDA Sanctioned Plots &middot; Nagpur
+            NMRDA Sanctioned Plots &middot; Nagpur
           </p>
           <h1 className="mt-4 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
             Own a plot in Nagpur&rsquo;s fastest-growing corridor

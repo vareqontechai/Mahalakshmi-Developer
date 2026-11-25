@@ -15,7 +15,7 @@ export default function ProjectsPage() {
     <>
       <PageHeader
         title="Our Projects"
-        subtitle="NIT / NMRDA sanctioned plotted developments with modern amenities, across Nagpur's growth corridors."
+        subtitle="NMRDA sanctioned plotted developments with modern amenities, across Nagpur's growth corridors."
         crumbs={[{ label: "Projects" }]}
       />
       <section className="bg-white py-16">

@@ -38,7 +38,7 @@ export default function AboutSection() {
             Mahalaxmi Infra is one of Central India&rsquo;s leading names in
             sanctioned plotted development, headquartered in Nagpur. Since 2010,
             when it became one of the earliest companies to launch projects
-            under the merged NATP&ndash;NIT scheme, it has raised the standard
+            under the merged NATP&ndash;NMRDA scheme, it has raised the standard
             of plotted communities with modern infrastructure and thoughtful
             amenities.
           </p>

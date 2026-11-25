@@ -143,7 +143,7 @@ export const blogs: BlogPost[] = [
   {
     slug: "inside-mahalaxmi-nagar-41-everything-you-need-to-know-about-our-gumgaon-project",
     title: "Inside Mahalaxmi Nagar 41: Everything You Need to Know About Our Gumgaon Project",
-    excerpt: "A closer look at Mahalaxmi Nagar 41, the NIT/NMRDA-sanctioned layout at Gumgaon.",
+    excerpt: "A closer look at Mahalaxmi Nagar 41, the NMRDA-sanctioned layout at Gumgaon.",
     date: "2026-03-26",
     category: "Locations & Projects",
     thumb: "1774525144_thumb_Inside Mahalaxmi Nagar 41.png",

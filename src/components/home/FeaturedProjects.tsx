@@ -13,7 +13,7 @@ export default function FeaturedProjects() {
         <SectionHeading
           eyebrow="Ongoing Projects"
           title="Plots available now"
-          subtitle="NIT / NMRDA sanctioned layouts with modern amenities, planned for comfortable living and long-term value."
+          subtitle="NMRDA sanctioned layouts with modern amenities, planned for comfortable living and long-term value."
         />
         <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {ongoing.slice(0, 6).map((p) => (

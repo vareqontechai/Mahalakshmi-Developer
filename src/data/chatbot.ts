@@ -118,7 +118,7 @@ const intents: Intent[] = [
   {
     keys: ["nmrda", "nit", "sanctioned", "sanction", "approved", "approval", "authority"],
     reply: () => ({
-      text: "The developer describes our layouts as NIT / NMRDA sanctioned. Please ask us for the sanction details of the exact project you like, and verify its registration on the MahaRERA website.",
+      text: "The developer describes our layouts as NMRDA sanctioned. Please ask us for the sanction details of the exact project you like, and verify its registration on the MahaRERA website.",
       action: "enquiry",
     }),
   },

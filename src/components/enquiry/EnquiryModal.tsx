@@ -91,7 +91,7 @@ export default function EnquiryModal({ defaultProject = "", onClose }: Props) {
           <ul className="mt-8 space-y-4 text-sm text-white/90">
             <li className="flex gap-3">
               <ShieldCheck size={18} className="mt-0.5 shrink-0 text-gold" />
-              NIT / NMRDA sanctioned layouts
+              NMRDA sanctioned layouts
             </li>
             <li className="flex gap-3">
               <Landmark size={18} className="mt-0.5 shrink-0 text-gold" />
