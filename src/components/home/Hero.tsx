@@ -13,12 +13,12 @@ export default function Hero() {
   useEffect(() => {
     // Respect "reduce motion" settings: show the poster image only
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const isMobile = window.matchMedia("(max-width: 767px)").matches;
-    setVideoSrc(isMobile ? "/videos/hero-mobile.mp4" : "/videos/hero.mp4");
+    const isPhone = window.matchMedia("(max-width: 767px)").matches;
+    setVideoSrc(isPhone ? "/videos/hero-portrait.mp4" : "/videos/hero.mp4");
   }, []);
 
   return (
-    <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-brand-dark md:min-h-[calc(100svh-6rem)] md:items-center">
+    <section className="relative isolate flex min-h-[min(78svh,34rem)] items-end overflow-hidden bg-brand-dark md:min-h-[min(calc(100svh_-_6rem),48rem)] md:items-center">
       {/* Poster shows instantly, video plays over it */}
       <Image
         src="/images/hero-poster.jpg"
@@ -26,7 +26,7 @@ export default function Hero() {
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-[45%_center] md:object-center"
       />
       {videoSrc && (
         <video
@@ -43,10 +43,10 @@ export default function Hero() {
       )}
 
       {/* Dark overlays so the text stays readable */}
-      <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/85 via-brand-dark/55 to-brand-dark/10" />
+      <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/90 via-brand-dark/55 to-brand-dark/10 md:bg-gradient-to-r md:from-brand-dark/85 md:via-brand-dark/55 md:to-brand-dark/10" />
       <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />
 
-      <div className="relative mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div className="relative mx-auto w-full max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
         <div className="max-w-2xl text-white">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold sm:text-sm">
             NMRDA Sanctioned Plots &middot; Nagpur
@@ -75,7 +75,7 @@ export default function Hero() {
             </Link>
           </div>
 
-          <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/90">
+          <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/90 sm:mt-10">
             <li className="flex items-center gap-2">
               <ShieldCheck size={18} className="text-gold" /> RERA registered projects
             </li>
