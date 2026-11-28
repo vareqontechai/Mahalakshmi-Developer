@@ -105,6 +105,7 @@ nearby: [
     tagline: "Pioneering Landscapes for a Better Tomorrow.",
     description:
       "A large NMRDA sanctioned layout developed in two phases across Sector 1 and Sector 2, with a landscaped clubhouse, sports courts and open spaces, close to the Samruddhi Expressway.",
+    totalPlots: 900,
     highlights: [
       "NMRDA sanctioned layout",
       "Two phases across Sector 1 and Sector 2",
