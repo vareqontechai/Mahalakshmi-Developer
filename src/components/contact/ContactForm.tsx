@@ -73,7 +73,7 @@ export default function ContactForm() {
         </div>
         <div>
           <label htmlFor="c-phone" className={label}>Mobile number</label>
-          <input id="c-phone" name="phone" type="tel" inputMode="numeric" autoComplete="tel-national" placeholder="98765 43210" className={field} />
+          <input id="c-phone" name="phone" type="tel" inputMode="numeric" autoComplete="tel-national" placeholder="XXXX XXXX" className={field} />
           {errors.phone && <p className="mt-1 text-xs text-red-600">{errors.phone}</p>}
         </div>
       </div>

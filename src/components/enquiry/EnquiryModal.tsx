@@ -148,7 +148,7 @@ export default function EnquiryModal({ defaultProject = "", onClose }: Props) {
                       type="tel"
                       inputMode="numeric"
                       autoComplete="tel-national"
-                      placeholder="98765 43210"
+                      placeholder="XXXX XXXX"
                       className="w-full rounded-r-lg border border-neutral-300 px-4 py-2.5 text-sm outline-none transition focus:border-brand focus:ring-2 focus:ring-brand/20"
                     />
                   </div>
