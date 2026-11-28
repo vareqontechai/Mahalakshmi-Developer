@@ -18,7 +18,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative isolate flex min-h-[calc(100svh-6rem)] items-center overflow-hidden bg-brand-dark">
+    <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-brand-dark md:min-h-[calc(100svh-6rem)] md:items-center">
       {/* Poster shows instantly, video plays over it */}
       <Image
         src="/images/hero-poster.jpg"

@@ -11,7 +11,7 @@ const pillars = [
 
 export default function AboutSection() {
   return (
-    <section className="bg-cream py-20">
+    <section className="bg-cream py-12 sm:py-20">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
         {/* Image with offset gold frame */}
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">

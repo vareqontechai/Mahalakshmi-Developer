@@ -24,7 +24,7 @@ export default function TestimonialsPage() {
         crumbs={[{ label: "Testimonials" }]}
       />
 
-      <section className="bg-cream py-20">
+      <section className="bg-cream py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {hasSamples && (
             <p className="mb-10 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-center text-sm text-red-700">

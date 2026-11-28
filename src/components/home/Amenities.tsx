@@ -24,7 +24,7 @@ const amenities = [
 
 export default function Amenities() {
   return (
-    <section className="bg-brand-light/60 py-20">
+    <section className="bg-brand-light/60 py-12 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Amenities"

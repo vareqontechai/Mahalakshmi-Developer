@@ -3,7 +3,6 @@
 import { useEffect, useMemo, useState } from "react";
 import clsx from "clsx";
 import ProjectCard from "./ProjectCard";
-import EnquiryButton from "@/components/ui/EnquiryButton";
 import type { Project, ProjectStatus } from "@/types/project";
 
 type Filter = "all" | ProjectStatus;
@@ -66,17 +65,7 @@ export default function ProjectsExplorer({ projects }: { projects: Project[] }) 
       ) : (
         <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {visible.map((p, i) => (
-            <div key={p.slug} className="flex flex-col gap-3">
-              <ProjectCard project={p} />
-              {p.status === "upcoming" && (
-                <EnquiryButton
-                  project={p.name}
-                  className="rounded-full border border-brand px-5 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand hover:text-white"
-                >
-                  Register interest
-                </EnquiryButton>
-              )}
-            </div>
+            <ProjectCard key={p.slug} project={p} eager={i === 0} />
           ))}
         </div>
       )}

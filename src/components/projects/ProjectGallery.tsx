@@ -50,7 +50,7 @@ export default function ProjectGallery({ images, aspect = "landscape" }: Props) 
             key={img.src}
             type="button"
             onClick={() => setIndex(i)}
-            className={`group relative overflow-hidden rounded-xl bg-brand-light ${
+            className={`group relative overflow-hidden rounded-xl bg-brand-light cursor-pointer ${
               aspect === "portrait" ? "aspect-[4/5]" : "aspect-[4/3]"
             }`}
             aria-label={`Open photo: ${img.alt}`}
@@ -81,7 +81,7 @@ export default function ProjectGallery({ images, aspect = "landscape" }: Props) 
             type="button"
             onClick={close}
             aria-label="Close"
-            className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20"
+            className="absolute right-4 top-4 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 cursor-pointer"
           >
             <X size={24} />
           </button>
@@ -92,7 +92,7 @@ export default function ProjectGallery({ images, aspect = "landscape" }: Props) 
                 type="button"
                 onClick={(e) => { e.stopPropagation(); prev(); }}
                 aria-label="Previous photo"
-                className="absolute left-3 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 sm:left-6"
+                className="absolute left-3 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 sm:left-6 cursor-pointer"
               >
                 <ChevronLeft size={28} />
               </button>
@@ -100,7 +100,7 @@ export default function ProjectGallery({ images, aspect = "landscape" }: Props) 
                 type="button"
                 onClick={(e) => { e.stopPropagation(); next(); }}
                 aria-label="Next photo"
-                className="absolute right-3 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 sm:right-6"
+                className="absolute right-3 rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 sm:right-6 cursor-pointer"
               >
                 <ChevronRight size={28} />
               </button>

@@ -19,20 +19,20 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" onClick={() => setOpen(false)} className="flex items-center">
+      <div className="mx-auto flex h-24 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <Link href="/" onClick={() => setOpen(false)} className="flex shrink-0 items-center">
           <Image
             src="/logo.png"
             alt="Mahalaxmi Infra - A Tradition of Trust"
             width={900}
             height={651}
             loading="eager"
-            className="h-20 w-auto"
+            className="h-16 w-auto lg:h-20"
           />
         </Link>
 
-        {/* Desktop nav */}
-        <nav className="hidden items-center gap-8 xl:flex">
+        {/* Desktop nav (from 960px) */}
+        <nav aria-label="Main" className="hidden items-center gap-5 min-[960px]:flex xl:gap-8">
           {navLinks.map((l) => (
             <Link
               key={l.href}
@@ -47,17 +47,17 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-5 xl:flex">
+        <div className="hidden items-center gap-4 min-[960px]:flex xl:gap-5">
           <a
             href={site.phoneHref}
-            className="flex items-center gap-2 text-sm font-semibold text-brand"
+            className="hidden items-center gap-2 text-sm font-semibold text-brand xl:flex"
           >
             <Phone size={16} /> {site.phone}
           </a>
           <button
             type="button"
-           onClick={() => openEnquiry()}
-            className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-gold-dark cursor-pointer"
+            onClick={() => openEnquiry()}
+            className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-gold-dark"
           >
             Book Site Visit
           </button>
@@ -65,8 +65,10 @@ export default function Navbar() {
 
         {/* Mobile toggle */}
         <button
+          type="button"
           aria-label="Toggle menu"
-          className="text-brand xl:hidden"
+          aria-expanded={open}
+          className="text-brand min-[960px]:hidden"
           onClick={() => setOpen(!open)}
         >
           {open ? <X size={28} /> : <Menu size={28} />}
@@ -75,7 +77,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <nav className="border-t border-neutral-200 bg-white xl:hidden">
+        <nav className="border-t border-neutral-200 bg-white min-[960px]:hidden">
           <div className="mx-auto flex max-w-7xl flex-col px-4 py-3 sm:px-6">
             {navLinks.map((l) => (
               <Link
@@ -96,7 +98,7 @@ export default function Navbar() {
                 setOpen(false);
                 openEnquiry();
               }}
-              className="mt-4 rounded-full bg-gold px-5 py-3 text-center font-semibold text-white"
+              className="mt-4 rounded-full bg-gold px-5 py-3 text-center font-semibold text-white cursor-pointer"
             >
               Book Site Visit
             </button>

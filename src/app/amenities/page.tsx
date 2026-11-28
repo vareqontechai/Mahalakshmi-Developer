@@ -47,8 +47,8 @@ export default function AmenitiesPage() {
       />
 
       {/* Themed blocks */}
-      <section className="bg-white py-20">
-        <div className="mx-auto max-w-7xl space-y-24 px-4 sm:px-6 lg:px-8">
+      <section className="bg-white py-12 sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-14 sm:space-y-24 px-4 sm:px-6 lg:px-8">
           {amenityGroups.map((g, i) => (
             <AmenityBlock key={g.id} group={g} reverse={i % 2 === 1} />
           ))}
@@ -56,7 +56,7 @@ export default function AmenitiesPage() {
       </section>
 
       {/* Infrastructure */}
-      <section className="bg-cream py-20">
+      <section className="bg-cream py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="Infrastructure"
@@ -80,7 +80,7 @@ export default function AmenitiesPage() {
       </section>
 
       {/* By project */}
-      <section className="bg-white py-20">
+      <section className="bg-white py-12 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             eyebrow="By Project"
