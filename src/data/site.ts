@@ -16,6 +16,11 @@ export const site = {
   instagram: "https://www.instagram.com/mahalaxminagpur/",
   },
   url: "https://pp.mahalaxmiinfra.in", // TODO: real subdomain
+  developer: {
+  name: "VareqonTech.ai",
+  url: "https://www.vareqontech.ai/",
+  logo: { src: "/vareqon-logo.png", width: 314, height: 96},
+},
 };
 
 export const navLinks = [

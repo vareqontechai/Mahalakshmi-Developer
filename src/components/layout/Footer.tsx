@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
 import { site, navLinks } from "@/data/site";
 import SocialLinks from "./SocialLinks";
+import DevCredit from "./DevCredit";
 
 export default function Footer() {
   return (
@@ -81,6 +82,11 @@ export default function Footer() {
             subject to change. Please verify project details on the MahaRERA
             website. © {site.copyrightYear} {site.name}.
           </p>
+        </div>
+        <div className=" bg-black">
+          <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+            <DevCredit />
+          </div>
         </div>
       </div>
     </footer>

@@ -43,7 +43,7 @@ export default function TermsPage() {
         </li>
         <li>
           Please visit the site and check all documents yourself before buying. You can verify
-          project registrations on the MahaRERA website (maharera.mahaonline.gov.in).
+          project registrations on the MahaRERA website (maharera.maharashtra.gov.in).
         </li>
       </ul>
 
