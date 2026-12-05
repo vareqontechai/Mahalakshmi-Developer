@@ -20,7 +20,14 @@ export const site = {
   name: "VareqonTech.ai",
   url: "https://www.vareqontech.ai/",
   logo: { src: "/vareqon-logo.png", width: 314, height: 96},
-},
+  },
+  location: { lat: 21.0946651, lng: 79.0662868 },
+};
+
+export const maps = {
+  embed: `https://maps.google.com/maps?q=${site.location.lat},${site.location.lng}&z=16&output=embed`,
+  view: `https://www.google.com/maps/search/?api=1&query=${site.location.lat},${site.location.lng}`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${site.location.lat},${site.location.lng}`,
 };
 
 export const navLinks = [

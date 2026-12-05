@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Phone, MessageCircle, Mail, MapPin } from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import ContactForm from "@/components/contact/ContactForm";
-import { site } from "@/data/site";
+import { site, maps } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -20,6 +20,7 @@ export default function ContactPage() {
     { icon: MessageCircle, title: "WhatsApp", value: "Chat with us", href: wa, external: true },
     { icon: Mail, title: "Email", value: site.email, href: `mailto:${site.email}` },
     { icon: MapPin, title: "Visit us", value: site.address },
+    { icon: MapPin, title: "Visit us", value: site.address, href: maps.directions, external: true },
   ];
 
   return (
@@ -78,16 +79,31 @@ export default function ContactPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="h-80 overflow-hidden rounded-2xl border border-neutral-200 sm:h-96">
             <iframe
-              title="Mahalaxmi Infra head office location"
-              src="https://maps.google.com/maps?q=Laxmi%20Vihar%20Complex%20No.3%20Somalwada%20Nagpur&z=15&output=embed"
+              title="Office location map"
+              src={maps.embed}
               className="h-full w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
-          <p className="mt-3 text-center text-xs text-neutral-500">
-            Map shows the Mahalaxmi Infra head office area.
-          </p>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            <a
+              href={maps.view}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-brand px-5 py-2.5 text-sm font-semibold text-brand transition hover:bg-brand hover:text-white"
+            >
+              Open in Google Maps
+            </a>
+            <a
+              href={maps.directions}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-gold-dark"
+            >
+              Get directions
+            </a>
+          </div>
         </div>
       </section>
     </>

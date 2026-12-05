@@ -34,8 +34,8 @@ export default async function ProjectPage({ params }: Params) {
   if (!project) notFound();
 
   const statusLabel = { ongoing: "Ongoing", upcoming: "Upcoming", completed: "Completed" }[project.status];
-  const plan = project.masterPlan ?? project.layoutPlan;
-  const planLabel = project.masterPlan ? "Master plan" : "Layout plan";
+  const plan = project.layoutPlan;
+  const planLabel = "Layout plan";
   const others = projects.filter((p) => p.slug !== project.slug).slice(0, 3);
   const wa = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
     `Hello, I'm interested in ${project.name}. Please share details.`
@@ -221,7 +221,7 @@ export default async function ProjectPage({ params }: Params) {
       {plan && (
         <section className="bg-cream py-16">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <SectionHeading eyebrow="Plan" title={planLabel} />
+            <SectionHeading eyebrow="Layout" title={planLabel} />
             <a
               href={plan}
               target="_blank"

@@ -1,5 +1,5 @@
 import { projects } from "@/data/projects";
-import { site } from "@/data/site";
+import { site, maps } from "@/data/site";
 import type { Project } from "@/types/project";
 
 export interface BotLink {
@@ -149,7 +149,10 @@ const intents: Intent[] = [
     keys: ["address", "office", "directions", "map", "find you", "where are you"],
     reply: () => ({
       text: `Our office: ${site.address}`,
-      links: [{ label: "Contact page and map", href: "/contact" }],
+      links: [
+        { label: "Get directions", href: maps.directions },
+        { label: "Contact page and map", href: "/contact" },
+      ],
     }),
   },
   {

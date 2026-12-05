@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
-import { site, navLinks } from "@/data/site";
+import { site, navLinks, maps } from "@/data/site";
 import SocialLinks from "./SocialLinks";
 import DevCredit from "./DevCredit";
 
@@ -55,7 +55,14 @@ export default function Footer() {
             </li>
             <li className="flex gap-3">
               <MapPin size={16} className="mt-0.5 shrink-0 text-gold" />
-              <span>{site.address}</span>
+              <a
+                href={maps.directions}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition hover:text-gold"
+              >
+                {site.address}
+              </a>
             </li>
           </ul>
           <div className="mt-5">

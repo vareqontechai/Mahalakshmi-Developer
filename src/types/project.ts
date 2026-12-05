@@ -22,7 +22,6 @@ export interface Project {
   coverImage: string;
   gallery: GalleryImage[];
   siteProgress?: GalleryImage[];
-  masterPlan?: string;
   layoutPlan?: string;
   teaser?: string;
   coverType?: "render" | "plan";
