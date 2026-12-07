@@ -143,6 +143,7 @@ nearby: [
       img(M41, "gallery-11.jpg", "Temple"),
       img(M41, "gallery-12.jpg", "Temple and cricket pitch from above"),
       img(M41, "gallery-13.jpg", "Sports courts from above"),
+      img(M41, "gallery-14.jpg", "Entrance circle"),
     ],
     siteProgress: [
       img(M41, "site-01.jpg", "Site progress at Mahalaxmi Nagar 41"),

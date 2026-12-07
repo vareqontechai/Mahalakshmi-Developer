@@ -19,7 +19,6 @@ export const site = {
   developer: {
   name: "VareqonTech.ai",
   url: "https://www.vareqontech.ai/",
-  logo: { src: "/vareqon-logo.png", width: 314, height: 96},
   },
   location: { lat: 21.0946651, lng: 79.0662868 },
 };

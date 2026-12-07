@@ -15,7 +15,7 @@ export default function Footer() {
             alt="Mahalaxmi Infra"
             width={900}
             height={651}
-            className="h-16 w-auto"
+            className="h-20 w-auto"
           />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-neutral-600">
             {site.description}
@@ -71,9 +71,10 @@ export default function Footer() {
         </div>
       </div>
 
+      {/* Legal notice */}
       <div className="border-t border-brand/10">
-        <div className="mx-auto max-w-7xl px-4 py-5 text-xs leading-relaxed text-neutral-500 sm:px-6 lg:px-8">
-          <div className="mb-2 flex gap-4">
+        <div className="mx-auto max-w-7xl px-4 py-5 text-center text-xs leading-relaxed text-neutral-500 sm:px-6 lg:px-8">
+          <div className="mb-2 flex justify-center gap-4">
             <Link href="/privacy-policy" className="underline transition hover:text-gold">
               Privacy Policy
             </Link>
@@ -85,15 +86,20 @@ export default function Footer() {
             {site.partnerNote} MahaRERA Agent No: {site.reraAgentNo}
           </p>
           <p className="mt-1">
-            Images, plans and amenities shown are for representation only and
-            subject to change. Please verify project details on the MahaRERA
-            website. © {site.copyrightYear} {site.name}.
+            Images, plans and amenities shown are for representation only and subject to
+            change. Please verify project details on the MahaRERA website.
           </p>
         </div>
-        <div className=" bg-black">
-          <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
-            <DevCredit />
-          </div>
+      </div>
+
+      {/* Copyright + managed by (dark strip) */}
+      <div className="bg-black px-4 pb-32 pt-5 text-center text-sm text-white/80 sm:pb-5">
+        <p>
+          &copy; Copyright {site.copyrightYear}{" "}
+          <span className="font-semibold text-white">{site.name}</span>. All Rights Reserved
+        </p>
+        <div className="mt-1">
+          <DevCredit />
         </div>
       </div>
     </footer>
