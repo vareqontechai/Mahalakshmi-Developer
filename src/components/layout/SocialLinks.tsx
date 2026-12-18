@@ -19,18 +19,6 @@ export default function SocialLinks() {
   return (
     <div className="flex gap-3">
       <a
-        href={site.social.youtube}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Mahalaxmi Infra on YouTube"
-        className={btn}
-      >
-        <svg {...svgProps}>
-          <rect x="2.5" y="5" width="19" height="14" rx="4" />
-          <path d="m10 9.2 5 2.8-5 2.8z" fill="currentColor" />
-        </svg>
-      </a>
-      <a
         href={site.social.instagram}
         target="_blank"
         rel="noopener noreferrer"

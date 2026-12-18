@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { MapPin, Check, Phone, MessageCircle, ExternalLink, ShieldCheck} from "lucide-react";
+import { MapPin, Check, Phone, MessageCircle, ExternalLink, ShieldCheck, Download} from "lucide-react";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeading from "@/components/ui/SectionHeading";
 import EnquiryButton from "@/components/ui/EnquiryButton";
@@ -9,6 +9,9 @@ import ProjectCard from "@/components/projects/ProjectCard";
 import ProjectGallery from "@/components/projects/ProjectGallery";
 import { projects, getProjectBySlug } from "@/data/projects";
 import { site } from "@/data/site";
+import BrochureSection from "@/components/projects/BrochureSection";
+import NearbySection from "@/components/projects/NearbySection";
+import ProjectAmenities from "@/components/projects/ProjectAmenities";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -41,14 +44,14 @@ export default async function ProjectPage({ params }: Params) {
     `Hello, I'm interested in ${project.name}. Please share details.`
   )}`;
 
-  const facts = [
-    { label: "Project type", value: project.type },
-    { label: "Location", value: project.location },
-    project.totalPlots ? { label: "Total plots", value: String(project.totalPlots) } : null,
-    project.plotSize ? { label: "Plot sizes", value: project.plotSize } : null,
-    project.area ? { label: "Area", value: project.area } : null,
-    { label: "Status", value: statusLabel },
-  ].filter(Boolean) as { label: string; value: string }[];
+const facts = [
+  { label: "Project type", value: project.type },
+  { label: "Location", value: project.location },
+  project.totalPlots ? { label: "Total plots", value: String(project.totalPlots) } : null,
+  { label: "Status", value: statusLabel },
+  project.area ? { label: "Project area", value: project.area } : null,
+  project.plotSize ? { label: "Plot sizes", value: project.plotSize } : null,
+].filter(Boolean) as { label: string; value: string }[];
 
   return (
     <>
@@ -77,7 +80,7 @@ export default async function ProjectPage({ params }: Params) {
             )}
           </div>
 
-          <dl className="mt-6 grid grid-cols-2 gap-4 rounded-2xl border border-neutral-200 p-5 sm:grid-cols-3 lg:grid-cols-5">
+          <dl className="mt-6 grid grid-cols-2 gap-4 rounded-2xl border border-neutral-200 p-5 sm:grid-cols-3 lg:grid-cols-[repeat(auto-fit,minmax(10rem,1fr))]">
             {facts.map((f) => (
               <div key={f.label}>
                 <dt className="text-xs uppercase tracking-wider text-neutral-500">{f.label}</dt>
@@ -111,20 +114,6 @@ export default async function ProjectPage({ params }: Params) {
                 </li>
               ))}
             </ul>
-
-            {project.nearby && (
-              <>
-                <h3 className="mt-10 text-lg font-semibold text-brand">Nearby connectivity</h3>
-                <ul className="mt-4 divide-y divide-neutral-200 rounded-xl border border-neutral-200">
-                  {project.nearby.map((n) => (
-                    <li key={n.place} className="flex justify-between px-4 py-3 text-sm">
-                      <span className="text-neutral-700">{n.place}</span>
-                      <span className="font-semibold text-brand">{n.time}</span>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
           </div>
 
           <aside className="lg:sticky lg:top-28 lg:self-start">
@@ -137,9 +126,10 @@ export default async function ProjectPage({ params }: Params) {
               </p>
               <EnquiryButton
                 project={project.name}
-                className="mt-5 w-full rounded-full bg-gold px-6 py-3 text-sm font-semibold text-white transition hover:bg-gold-dark"
+                brochure={{ project: project.name, url: project.brochureUrl }}
+                className="mt-3 flex w-full items-center justify-center gap-2 rounded-full border border-neutral-300 px-4 py-2.5 text-sm font-semibold text-brand transition hover:border-gold hover:text-gold"
               >
-                {project.status === "upcoming" ? "Register Interest" : "Book Site Visit"}
+                <Download size={16} /> {project.brochureUrl ? "Download brochure" : "Request brochure"}
               </EnquiryButton>
               <div className="mt-3 grid grid-cols-2 gap-3">
                 <a
@@ -168,22 +158,9 @@ export default async function ProjectPage({ params }: Params) {
         </div>
       </section>
 
-      {/* Amenities */}
-      {project.amenities.length > 0 && (
-        <section className="bg-brand-light/60 py-16">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <SectionHeading eyebrow="Amenities" title="What you get" />
-            <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {project.amenities.map((a) => (
-                <li key={a} className="flex items-center gap-3 rounded-xl bg-white px-4 py-3 text-sm text-neutral-700 shadow-sm">
-                  <Check size={18} className="shrink-0 text-gold" />
-                  {a}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
+      <BrochureSection project={project} />
+      <ProjectAmenities project={project} />
+      <NearbySection project={project} />
 
       {/* Real site photos */}
       {project.siteProgress && project.siteProgress.length > 0 && (

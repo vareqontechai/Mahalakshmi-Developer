@@ -5,6 +5,12 @@ export interface GalleryImage {
   alt: string;
 }
 
+export interface NearbyItem {
+  group?: string;
+  place: string;
+  time?: string;
+}
+
 export interface Project {
   slug: string;
   name: string;
@@ -26,7 +32,7 @@ export interface Project {
   teaser?: string;
   coverType?: "render" | "plan";
   address?: string;
-  nearby?: { place: string; time: string }[];
+  nearby?: NearbyItem[];
   area?: string;
   brochureUrl?: string;
 }

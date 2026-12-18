@@ -12,8 +12,7 @@ export const site = {
   partnerNote: "Authorized channel partner of Mahalaxmi Infra.",
   copyrightYear: 2026,
   social: {
-  youtube: "https://www.youtube.com/channel/UC4bvBlUgF6CWV0B8M3P0vCQ",
-  instagram: "https://www.instagram.com/mahalaxminagpur/",
+  instagram: "https://www.instagram.com/prajwal_petkar_estates?jplx=ZHI1ajFpajJseG4y",
   },
   url: "https://pp.mahalaxmiinfra.in", // TODO: real subdomain
   developer: {

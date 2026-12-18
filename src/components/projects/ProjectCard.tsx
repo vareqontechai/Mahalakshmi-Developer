@@ -53,26 +53,25 @@ export default function ProjectCard({
         </div>
 
         <div className="flex flex-1 flex-col p-5 pb-3">
-          <h3 className="text-lg font-semibold text-brand">{project.name}</h3>
+          <h3 className="text-lg font-semibold leading-snug text-brand">{project.name}</h3>
           <p className="mt-1 flex items-center gap-1.5 text-sm text-neutral-500">
             <MapPin size={14} className="shrink-0 text-gold" />
             {project.location}
           </p>
-          <p className="mt-3 line-clamp-2 min-h-[3rem] text-sm leading-relaxed text-neutral-600">
-            {project.tagline}
-          </p>
-          <div className="mt-3 flex min-h-7 flex-wrap gap-2">
+          <dl className="mt-4 grid min-h-[3.5rem] grid-cols-2 gap-3 border-t border-neutral-100 pt-4 text-sm">
             {project.totalPlots && (
-              <span className="rounded-full bg-brand-light px-3 py-1 text-xs font-medium text-brand">
-                {project.totalPlots} plots
-              </span>
+              <div>
+                <dt className="text-[11px] uppercase tracking-wider text-neutral-500">Total plots</dt>
+                <dd className="font-semibold text-brand">{project.totalPlots}</dd>
+              </div>
             )}
-            {project.plotSize && (
-              <span className="rounded-full bg-brand-light px-3 py-1 text-xs font-medium text-brand">
-                {project.plotSize}
-              </span>
+            {project.area && (
+              <div>
+                <dt className="text-[11px] uppercase tracking-wider text-neutral-500">Project area</dt>
+                <dd className="font-semibold text-brand">{project.area}</dd>
+              </div>
             )}
-          </div>
+          </dl>
         </div>
       </Link>
 

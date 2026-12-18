@@ -90,8 +90,7 @@ export default function AmenitiesPage() {
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {withAmenities.map((p) => (
               <div key={p.slug} className="flex flex-col rounded-2xl border border-neutral-200 p-6">
-                <h3 className="text-lg font-semibold text-brand">{p.shortName}</h3>
-                <p className="text-xs text-neutral-500">{p.name}</p>
+                <h3 className="text-lg font-semibold text-brand">{p.name}</h3>
                 <ul className="mt-4 flex-1 space-y-2 text-sm text-neutral-700">
                   {p.amenities.slice(0, 5).map((a) => (
                     <li key={a}>&bull; {a}</li>
