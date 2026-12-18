@@ -667,7 +667,7 @@ export default function ChatWidget() {
             ? "Close chat"
             : "Open chat assistant"
         }
-        className="fixed bottom-5 left-5 z-[100] flex h-14 cursor-pointer items-center gap-2.5 rounded-full bg-brand pl-4 pr-5 text-white shadow-lg transition hover:scale-105"
+        className="fixed bottom-4 left-3 z-[100] flex h-11 w-11 cursor-pointer items-center justify-center gap-2.5 rounded-full bg-brand text-white shadow-lg transition hover:scale-105 sm:bottom-5 sm:left-5 sm:h-14 sm:w-auto sm:pl-4 sm:pr-5"
       >
         <span className="relative">
           {open ? (
