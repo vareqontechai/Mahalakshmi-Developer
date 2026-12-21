@@ -35,4 +35,6 @@ export interface Project {
   nearby?: NearbyItem[];
   area?: string;
   brochureUrl?: string;
+  floors?: string;   
+  unitTypes?: string; 
 }

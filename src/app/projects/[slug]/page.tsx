@@ -51,6 +51,8 @@ const facts = [
   { label: "Status", value: statusLabel },
   project.area ? { label: "Project area", value: project.area } : null,
   project.plotSize ? { label: "Plot sizes", value: project.plotSize } : null,
+  project.floors ? { label: "Floors", value: project.floors } : null,
+  project.unitTypes ? { label: "Configurations", value: project.unitTypes } : null,
 ].filter(Boolean) as { label: string; value: string }[];
 
   return (

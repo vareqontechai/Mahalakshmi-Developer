@@ -46,6 +46,7 @@ export const projects: Project[] = [
     description:
       "Anaya is a plotted community of 524 premium plots set among greenery, close to the Samruddhi Expressway and Nagpur's growing IT and logistics hubs. At its heart is an exclusive clubhouse, Club Sutra, with leisure, sports and social spaces for the whole family.",
     totalPlots: 524,
+    area: "40 acres",
     plotSize: "1,100 – 4,000 sq. ft.",
     highlights: [
       "524 premium plots",
@@ -457,13 +458,22 @@ export const projects: Project[] = [
   description:
     "Tattva Apas is an apartment project at Beltarodi, Nagpur. The artist's impressions show residential towers with a landscaped podium level, including a swimming pool, play areas and seating decks. Please contact us for configurations, pricing and availability.",
   highlights: [
-    "Residential towers at Beltarodi",
-    "Landscaped podium amenities (as shown in the artist's impressions)",
+  "108 flats, ground plus 13 floors",
+  "2 BHK, 2.5 BHK and 3 BHK homes",
+  "Project area of 2.694 acres",
+  "Rooftop swimming pool with kids’ pool",
+  "D-Mart about 400 m away",
   ],
   amenities: [],
   coverImage: "/projects/tattva-apas/cover.jpg",
   brochureUrl: "/brochures/Tattva Apas.pdf",
   coverType: "render",
+  floors: "G + 13",
+  unitTypes: "2, 2.5 & 3 BHK",
+  area: "2.694 acres",
+  plotSize: "1,190 – 1,633 sq. ft.",
+  reraNo: "P50500054320",
+  address: "Tattva Apas, Plot No. 273, Mahalaxmi Nagar - 20, Near D-Mart, Beltarodi, Nagpur - 441108",
   gallery: gal("tattva-apas", [
     ["gallery-01.jpg", "Towers by day"],
     ["gallery-02.jpg", "Tower view"],

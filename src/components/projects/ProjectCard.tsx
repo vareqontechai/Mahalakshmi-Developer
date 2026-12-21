@@ -72,6 +72,11 @@ export default function ProjectCard({
               </div>
             )}
           </dl>
+          {project.unitTypes && (
+            <p className="mt-3 w-fit rounded-full bg-brand-light px-3 py-1 text-xs font-medium text-brand">
+              {project.unitTypes}
+            </p>
+          )}
         </div>
       </Link>
 
